@@ -74,6 +74,8 @@ that teams can actually use — governance-aware and defensible.
 
 ![PMP](https://img.shields.io/badge/PMP%C2%AE-EE3124?style=for-the-badge)
 ![KI-Manager IHK](https://img.shields.io/badge/KI--Manager%20IHK-005B7F?style=for-the-badge)
+![IBM Data Science](https://img.shields.io/badge/IBM%20Data%20Science-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+![LangChain Academy](https://img.shields.io/badge/LangChain%20Academy-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
 ---
 
