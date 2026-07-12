@@ -10,7 +10,7 @@ PMP-certified, hands-on in Python, n8n and Azure.
 ![AI Transformation](https://img.shields.io/badge/AI%20Transformation-0A66C2?style=for-the-badge)
 ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-6E56CF?style=for-the-badge)
 ![Graph RAG](https://img.shields.io/badge/Graph%20RAG-1C3C3C?style=for-the-badge)
-![Business-IT Bridge](https://img.shields.io/badge/Business--IT%20Bridge-0F766E?style=for-the-badge)
+![Bridging Business, Stakeholders & Engineering](https://img.shields.io/badge/Bridging%20Business%2C%20Stakeholders%20%26%20Engineering-0F766E?style=for-the-badge)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oleksandr-kushnir-ai/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alex.kushnir.da@gmail.com)
@@ -116,4 +116,4 @@ AGE 1.5.0 / PostgreSQL 16.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oleksandr-kushnir-ai/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alex.kushnir.da@gmail.com)
 
-<sub>AI Transformation · Agentic AI · Business Process Automation · Knowledge Systems · Business-IT Bridge</sub>
+<sub>AI Transformation · Agentic AI · Business Process Automation · Knowledge Systems · Bridging Business, Stakeholders & Engineering</sub>
