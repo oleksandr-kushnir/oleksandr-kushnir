@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0F1E"/>
+      <stop offset="0.55" stop-color="#101830"/>
+      <stop offset="1" stop-color="#0A1224"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F1F5F9"/>
+      <stop offset="1" stop-color="#9EC5F5"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="0.5" stop-color="#22C3D6"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="pipeGrad" gradientUnits="userSpaceOnUse" x1="120" y1="492" x2="1160" y2="492">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="0.45" stop-color="#22C3D6"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="0.18" cy="0.25" r="0.55">
+      <stop offset="0" stop-color="#1D4ED8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="0.85" cy="0.8" r="0.5">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="560" fill="url(#bg2)"/>
+  <rect width="1280" height="560" fill="url(#glow2)"/>
+  <rect width="1280" height="560" fill="url(#glow3)"/>
+  <rect x="8" y="8" width="1264" height="544" rx="18" fill="none" stroke="#1D2A48" stroke-width="1.5"/>
+
+  <!-- ===== LEFT: typography block ===== -->
+  <rect x="60" y="70" width="64" height="6" rx="3" fill="url(#accentGrad)"/>
+  <text x="60" y="140" font-size="56" font-weight="800" fill="url(#nameGrad)" letter-spacing="0.5">Oleksandr</text>
+  <text x="60" y="198" font-size="56" font-weight="800" fill="url(#nameGrad)" letter-spacing="0.5">Kushnir</text>
+
+  <text x="62" y="238" font-size="19" font-weight="600" fill="#7FB3F0" letter-spacing="0.3">AI Transformation &amp; Delivery Lead</text>
+  <text x="62" y="264" font-size="15" fill="#8FA1BB">Senior Technical Project Manager · PMP</text>
+
+  <text x="62" y="308" font-size="16.5" fill="#C4D2E6">I take AI projects from idea to production —</text>
+  <text x="62" y="332" font-size="16.5" fill="#C4D2E6">bridging business, stakeholders and engineering.</text>
+
+  <!-- proof chips -->
+  <g>
+    <rect x="60" y="362" width="252" height="36" rx="18" fill="#10203A" stroke="#2A4A78" stroke-width="1.2"/>
+    <circle cx="82" cy="380" r="4" fill="#34D399"/>
+    <text x="96" y="385" font-size="13.5" fill="#BBD0EA" font-weight="600">polygraphrag · Graph-RAG API</text>
+    <rect x="330" y="362" width="228" height="36" rx="18" fill="#10203A" stroke="#2A4A78" stroke-width="1.2"/>
+    <circle cx="352" cy="380" r="4" fill="#8B5CF6"/>
+    <text x="366" y="385" font-size="13.5" fill="#BBD0EA" font-weight="600">LightRAG · merged OSS fix</text>
+  </g>
+
+  <!-- ===== RIGHT: four pillar rows ===== -->
+  <g>
+    <!-- row 1 -->
+    <rect x="640" y="70" width="580" height="76" rx="14" fill="#0F1B33" stroke="#22304F" stroke-width="1.3"/>
+    <rect x="640" y="70" width="5" height="76" rx="2.5" fill="#3B82F6"/>
+    <g transform="translate(668,92)" fill="#3B82F6">
+      <rect x="0" y="3" width="24" height="3.5" rx="1.75"/>
+      <rect x="0" y="12" width="16" height="3.5" rx="1.75"/>
+      <rect x="0" y="21" width="20" height="3.5" rx="1.75"/>
+    </g>
+    <text x="712" y="102" font-size="19" font-weight="700" fill="#E9EFF8">AI Transformation &amp; Strategy</text>
+    <text x="712" y="126" font-size="13.5" fill="#7E90A9">Business needs → prioritized, feasible AI use cases</text>
+
+    <!-- row 2 -->
+    <rect x="640" y="158" width="580" height="76" rx="14" fill="#0F1B33" stroke="#22304F" stroke-width="1.3"/>
+    <rect x="640" y="158" width="5" height="76" rx="2.5" fill="#8B5CF6"/>
+    <g transform="translate(668,180)">
+      <rect x="0" y="6" width="26" height="21" rx="6" fill="none" stroke="#8B5CF6" stroke-width="2.2"/>
+      <line x1="13" y1="6" x2="13" y2="1" stroke="#8B5CF6" stroke-width="2.2"/>
+      <circle cx="13" cy="0" r="2.2" fill="#8B5CF6"/>
+      <circle cx="8.5" cy="16.5" r="2.4" fill="#8B5CF6"/>
+      <circle cx="17.5" cy="16.5" r="2.4" fill="#8B5CF6"/>
+    </g>
+    <text x="712" y="190" font-size="19" font-weight="700" fill="#E9EFF8">Agentic &amp; Autonomous AI</text>
+    <text x="712" y="214" font-size="13.5" fill="#7E90A9">Agent workflows for documents, research &amp; operations</text>
+
+    <!-- row 3 -->
+    <rect x="640" y="246" width="580" height="76" rx="14" fill="#0F1B33" stroke="#22304F" stroke-width="1.3"/>
+    <rect x="640" y="246" width="5" height="76" rx="2.5" fill="#22C3D6"/>
+    <g transform="translate(668,268)" stroke="#22C3D6" fill="#22C3D6">
+      <line x1="5" y1="8" x2="22" y2="5" stroke-width="2"/>
+      <line x1="22" y1="5" x2="14" y2="23" stroke-width="2"/>
+      <line x1="5" y1="8" x2="14" y2="23" stroke-width="2"/>
+      <circle cx="5" cy="8" r="3.6"/>
+      <circle cx="23" cy="5" r="3.6"/>
+      <circle cx="14" cy="23" r="3.6"/>
+    </g>
+    <text x="712" y="278" font-size="19" font-weight="700" fill="#E9EFF8">RAG &amp; Graph RAG Knowledge Systems</text>
+    <text x="712" y="302" font-size="13.5" fill="#7E90A9">Grounded answers from company knowledge · fewer hallucinations</text>
+
+    <!-- row 4 -->
+    <rect x="640" y="334" width="580" height="76" rx="14" fill="#0F1B33" stroke="#22304F" stroke-width="1.3"/>
+    <rect x="640" y="334" width="5" height="76" rx="2.5" fill="#E0A44A"/>
+    <g transform="translate(668,356)">
+      <path d="M13,0 L25,4.5 V13 C25,19.5 13,26 13,26 C13,26 1,19.5 1,13 V4.5 Z" fill="#E0A44A" fill-opacity="0.16" stroke="#E0A44A" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M8,13 L12,17 L18.5,9" fill="none" stroke="#E0A44A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="712" y="366" font-size="19" font-weight="700" fill="#E9EFF8">Delivery &amp; Governance · PMP</text>
+    <text x="712" y="390" font-size="13.5" fill="#7E90A9">Stakeholders, product &amp; engineering · human-in-the-loop</text>
+  </g>
+
+  <!-- ===== BOTTOM: delivery roadmap with milestones ===== -->
+  <g>
+    <text x="100" y="447" font-size="12" font-weight="700" fill="#55688A" letter-spacing="3">DELIVERY ROADMAP</text>
+
+    <!-- road -->
+    <line x1="100" y1="512" x2="1180" y2="512" stroke="#22314F" stroke-width="14" stroke-linecap="round"/>
+    <line x1="112" y1="512" x2="1168" y2="512" stroke="#4E6C9C" stroke-width="2" stroke-dasharray="12 14" stroke-linecap="round"/>
+
+    <!-- milestone 1 -->
+    <g text-anchor="middle">
+      <line x1="150" y1="484" x2="150" y2="505" stroke="#3B82F6" stroke-width="2.5"/>
+      <circle cx="150" cy="468" r="15" fill="#0D1830" stroke="#3B82F6" stroke-width="2.5"/>
+      <text x="150" y="473" font-size="13" font-weight="700" fill="#DCE7F5">1</text>
+      <text x="150" y="545" font-size="13.5" font-weight="600" fill="#9FB4D0">Idea</text>
+    </g>
+    <!-- milestone 2 -->
+    <g text-anchor="middle">
+      <line x1="400" y1="484" x2="400" y2="505" stroke="#2FA8DB" stroke-width="2.5"/>
+      <circle cx="400" cy="468" r="15" fill="#0D1830" stroke="#2FA8DB" stroke-width="2.5"/>
+      <text x="400" y="473" font-size="13" font-weight="700" fill="#DCE7F5">2</text>
+      <text x="400" y="545" font-size="13.5" font-weight="600" fill="#9FB4D0">Use case &amp; requirements</text>
+    </g>
+    <!-- milestone 3 -->
+    <g text-anchor="middle">
+      <line x1="650" y1="484" x2="650" y2="505" stroke="#22C3D6" stroke-width="2.5"/>
+      <circle cx="650" cy="468" r="15" fill="#0D1830" stroke="#22C3D6" stroke-width="2.5"/>
+      <text x="650" y="473" font-size="13" font-weight="700" fill="#DCE7F5">3</text>
+      <text x="650" y="545" font-size="13.5" font-weight="600" fill="#9FB4D0">Agentic build · RAG</text>
+    </g>
+    <!-- milestone 4 -->
+    <g text-anchor="middle">
+      <line x1="900" y1="484" x2="900" y2="505" stroke="#2BC9A8" stroke-width="2.5"/>
+      <circle cx="900" cy="468" r="15" fill="#0D1830" stroke="#2BC9A8" stroke-width="2.5"/>
+      <text x="900" y="473" font-size="13" font-weight="700" fill="#DCE7F5">4</text>
+      <text x="900" y="545" font-size="13.5" font-weight="600" fill="#9FB4D0">Evaluation &amp; governance</text>
+    </g>
+    <!-- final milestone: flag -->
+    <g text-anchor="middle">
+      <line x1="1130" y1="460" x2="1130" y2="505" stroke="#34D399" stroke-width="3"/>
+      <path d="M1130,460 L1168,468 L1130,476 Z" fill="#34D399"/>
+      <circle cx="1130" cy="512" r="5" fill="#0B0F1E" stroke="#34D399" stroke-width="2.5"/>
+      <text x="1130" y="545" font-size="13.5" font-weight="700" fill="#7EE0B8">Production</text>
+    </g>
+  </g>
+</svg>
