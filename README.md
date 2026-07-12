@@ -2,15 +2,17 @@
 
 # Oleksandr Kushnir
 
-### AI Consultant · Senior Technical Project Manager · Product Owner
+### AI Transformation & Delivery Lead · Senior Technical Project Manager · PMP
 
-Turning agentic AI, RAG and deterministic automation into **usable business workflows** —
+**I take AI projects from idea to production — working between the business and engineering sides.**
 PMP-certified, hands-on in Python, n8n and Azure.
 
-![AI Transformation](https://img.shields.io/badge/AI%20Transformation-0A66C2?style=for-the-badge)
-![Agentic AI](https://img.shields.io/badge/Agentic%20AI-6E56CF?style=for-the-badge)
 ![Autonomous AI Agents](https://img.shields.io/badge/Autonomous%20AI%20Agents-7C3AED?style=for-the-badge)
-![Graph RAG](https://img.shields.io/badge/Graph%20RAG-1C3C3C?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-4F46E5?style=for-the-badge)
+![RAG / Graph RAG](https://img.shields.io/badge/RAG%20%2F%20Graph%20RAG-1C3C3C?style=for-the-badge)
+
+![AI Transformation](https://img.shields.io/badge/AI%20Transformation-0A66C2?style=for-the-badge)
+![AI Solution Design](https://img.shields.io/badge/AI%20Solution%20Design-0E7490?style=for-the-badge)
 ![Bridging Business, Stakeholders & Engineering](https://img.shields.io/badge/Bridging%20Business%2C%20Stakeholders%20%26%20Engineering-0F766E?style=for-the-badge)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oleksandr-kushnir-ai/)
@@ -72,7 +74,6 @@ that teams can actually use — governance-aware and defensible.
 
 ![PMP](https://img.shields.io/badge/PMP%C2%AE-EE3124?style=for-the-badge)
 ![KI-Manager IHK](https://img.shields.io/badge/KI--Manager%20IHK-005B7F?style=for-the-badge)
-![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge)
 
 ---
 
@@ -117,4 +118,4 @@ AGE 1.5.0 / PostgreSQL 16.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oleksandr-kushnir-ai/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alex.kushnir.da@gmail.com)
 
-<sub>AI Transformation · Agentic AI · Autonomous AI Agents · Business Process Automation · Knowledge Systems · Bridging Business, Stakeholders & Engineering</sub>
+<sub>AI Transformation · Autonomous AI Agents · Generative AI · RAG / Graph RAG · Business Process Automation · Bridging Business, Stakeholders & Engineering</sub>
